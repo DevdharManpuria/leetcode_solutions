@@ -553,6 +553,7 @@ This project is licensed under the MIT License.
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Medium/0133-clone-graph/) | Medium |
 | [0684-redundant-connection](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/DevdharManpuria/leetcode_solutions/tree/main/LeetCode/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
